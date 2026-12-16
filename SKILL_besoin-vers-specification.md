@@ -20,7 +20,7 @@ et des technologies.
 
 ## Règles de l'entretien
 
-- Poser au maximum **sept questions au total, validation comprise**. Réserver la
+- Poser au maximum **cinq questions au total, validation comprise**. Réserver la
   dernière question disponible à la validation de la synthèse : au plus quatre
   questions de clarification, suivies d'une question de validation.
 - Poser **une seule question par message**, sur un seul point à décider. Afficher
